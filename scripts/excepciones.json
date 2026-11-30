@@ -70,5 +70,43 @@
     "tramite": "https://www.donostia.eus/Tramites/hasieraketa?idTramite=IGEAES&lang=es",
     "fuente": "https://sansebastianturismoa.eus/venir/zona-bajas-emisiones-zbe-donostia-san-sebastian/",
     "revisado": "2026-11-24"
+  },
+  "Palma": {
+    "historicos": "Pueden entrar sin pedir nada si la DGT los tiene acreditados como históricos: el Ayuntamiento los inscribe con los datos de la DGT (ordenanza, apartado 3.1.b).",
+    "pmr": "Con la tarjeta de aparcamiento de movilidad reducida, autorización para su coche habitual hasta que caduque la tarjeta, con la tarjeta visible. Para otros coches, permiso puntual pedido antes, el mismo día o hasta 5 días después.",
+    "residentes": "Pagar aquí el impuesto no da permiso. Cuenta estar empadronado dentro de la zona: esos vecinos se inscriben en el registro municipal (autorización que se renueva cada 5 años). Desde el 1 de enero de 2027 la etiqueta B deja de entrar libremente y necesitará autorización.",
+    "residentes_exentos": false,
+    "visitantes": "Los coches sin etiqueta pueden entrar sin permiso para ir a un aparcamiento público subterráneo, si entran en él en 30 minutos. Los hoteles pasan la matrícula de sus clientes (solo para dejar y recoger equipaje). Para ir a un centro sanitario hay itinerarios señalizados. Coches con matrícula extranjera: inscribirse al menos 5 días antes en mobipalma.mobi (permiso de 30 días).",
+    "tramite": "https://www.mobipalma.mobi",
+    "fuente": "https://mobipalma.mobi/wp-content/uploads/2024/11/ORDENANZA-ZBE-PALMA-OCTUBRE-2024-castellano-DEFINITIVO.pdf",
+    "revisado": "2026-11-30"
+  },
+  "Sevilla (Cartuja)": {
+    "historicos": "No aparecen en la lista de excepciones del Ayuntamiento. Si tu histórico no tiene etiqueta, pregunta en sevilla.org antes de entrar.",
+    "pmr": "Pueden entrar presentando antes una declaración responsable (modelo M021) con la tarjeta de movilidad reducida y la matrícula, en la sede electrónica o con cita previa.",
+    "residentes": "Pagar aquí el impuesto no da permiso. Los vecinos de la zona necesitan la acreditación de residente (tipo A) del Distrito Triana, y los que tienen plaza de garaje dentro, la acreditación tipo B.",
+    "residentes_exentos": false,
+    "visitantes": "No hay permiso de visita, pero cualquier coche puede entrar para ir a un aparcamiento de rotación de la zona (se detecta por la matrícula, sin trámite). Hay bolsas de aparcamiento gratuitas de 24 horas (unas 2.900 plazas al oeste y 500 al norte). Solo se aplica de lunes a viernes no festivos, de 7:00 a 19:00.",
+    "tramite": "https://www.sevilla.org/servicios/movilidad/tramites-normativa/tramites",
+    "fuente": "https://www.sevilla.org/servicios/movilidad/zbe/excepciones-y-usuarios-afectados",
+    "revisado": "2026-11-30"
+  },
+  "Dos Hermanas": {
+    "historicos": "Pueden entrar los clasificados como históricos por la DGT, inscribiéndolos antes en el registro municipal de vehículos autorizados (se renueva cada dos años).",
+    "pmr": "Autorización continua para el coche del titular de la tarjeta de movilidad reducida, inscrito en el registro municipal (se renueva cada dos años).",
+    "residentes": "Pagar aquí el impuesto o estar empadronado no da permiso: la ordenanza no tiene excepción para vecinos.",
+    "residentes_exentos": false,
+    "visitantes": "Los coches sin etiqueta o con B pueden pedir autorizaciones de un día o de unos días concretos, hasta 30 al año, en el registro municipal. Solo se aplica de lunes a las 7:30 a viernes a las 20:00.",
+    "fuente": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1711065659987-final-5b2e0611-1.pdf",
+    "revisado": "2026-11-30"
+  },
+  "Molina de Segura": {
+    "historicos": "Pueden entrar inscribiéndolos antes en el registro municipal de vehículos autorizados en la ZBE (no tienen acceso libre).",
+    "pmr": "Pueden entrar los vehículos que transportan a personas con movilidad reducida, inscritos antes en el registro municipal.",
+    "residentes": "Pagar aquí el impuesto no da permiso. Los vecinos que viven dentro de la zona, y quienes tienen plaza de garaje privado dentro, pueden inscribir su coche en el registro municipal.",
+    "residentes_exentos": false,
+    "visitantes": "Los coches sin etiqueta pueden pedir permiso de acceso esporádico en el registro municipal. Los aparcamientos públicos de la Plaza de la Molinera, La Muralla, Plaza de la Compañía y el acceso a Vega Plaza quedan fuera de la zona.",
+    "fuente": "https://borm.es/services/anuncio/ano/2024/numero/5943/pdf",
+    "revisado": "2026-11-30"
   }
 }
