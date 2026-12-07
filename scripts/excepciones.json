@@ -19,6 +19,33 @@
     "revisado": "2026-11-24",
     "residentes": "Los coches sin etiqueta dados de alta en Almería (los que pagan aquí el impuesto de circulación) pueden entrar durante un periodo transitorio de tres años. Confirma en el Ayuntamiento si sigue en vigor."
   },
+  "Alicante": {
+    "historicos": "Pueden entrar libremente los clasificados como históricos por la DGT (ordenanza, anexo II.1).",
+    "pmr": "Pueden entrar con la tarjeta de movilidad reducida, dando de alta antes hasta dos coches en la plataforma de la ZBE (anexo II.1).",
+    "residentes": "Pagar aquí el impuesto no da permiso: la zona solo restringe el Casco Antiguo (Anillo I). Entran libremente, tengan o no etiqueta, los empadronados en la zona y quienes tienen vivienda, garaje o plaza de garaje (en propiedad o alquiler) dentro.",
+    "residentes_exentos": false,
+    "visitantes": "Los vecinos de la zona pueden invitar coches sin etiqueta hasta 10 días al mes (un permiso por día), por la app de la ZBE o la web municipal, con hasta 3 meses de antelación o 10 días después. Los clientes de hoteles y aparcamientos públicos de la zona pueden pedir permiso acreditando la estancia, hasta 5 días después. También hay permiso para citas médicas, colegios y dejar o recoger viajeros. Fuera del Casco Antiguo (Anillos II y III) se circula libremente.",
+    "fuente": "https://www.alicante.es/sites/default/files/documentos/202501/ordenanza-zbe-alicante.pdf",
+    "revisado": "2026-12-07"
+  },
+  "Granada": {
+    "historicos": "Si el coche está dado de alta (domicilio fiscal) en Granada, entra como cualquier vecino. Si es de fuera y no tiene etiqueta, necesita una autorización puntual del Ayuntamiento (por ejemplo, para un evento).",
+    "pmr": "Las personas con movilidad reducida o discapacidad reconocida quedan fuera de la ZBE. Si el coche no tenía ya autorización de acceso, pide autorización previa al área de Movilidad (zbe@granada.org).",
+    "residentes": "Los coches sin etiqueta con domicilio fiscal en Granada (los que pagan aquí el impuesto de circulación) pueden entrar sin hacer ningún trámite. Los dueños de garaje o plaza dentro de la zona pueden pedir permiso para un coche de fuera sin etiqueta.",
+    "visitantes": "Los coches de fuera con etiqueta (B, C, ECO o CERO) entran libremente. Sin etiqueta, puedes ir a un aparcamiento público adherido si te quedas más de una hora (no se puede aparcar en la calle), y hay aparcamientos de borde sin restricción. También hay autorizaciones temporales para ir a centros sanitarios, farmacias de guardia, talleres, citaciones judiciales y personas con renta baja. La zona funciona todos los días a todas horas.",
+    "tramite": "https://sede.granada.org/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000025769463107717",
+    "fuente": "https://www.granada.org/inet/wprensa.nsf/wwnov/80C3C693BD02419EC1258C4D002891CE",
+    "revisado": "2026-12-07"
+  },
+  "Vitoria-Gasteiz": {
+    "historicos": "Pueden entrar los catalogados como históricos en el permiso de circulación (ordenanza, art. 10.1.c). El Ayuntamiento inscribe de oficio a quien puede comprobar; si no, se pide por la web, la app o las oficinas municipales.",
+    "pmr": "Pueden entrar los coches adaptados y los de titulares de tarjeta de movilidad reducida (mientras dure la tarjeta). Sin tarjeta, con informe médico de movilidad reducida o enfermedad (art. 10.1.a y b).",
+    "residentes": "Pagar aquí el impuesto no da permiso. Los vecinos que viven dentro de la zona pueden entrar solo hasta el 15 de septiembre de 2027 (dos años, no renovable). También pueden entrar quienes tienen plaza de garaje dentro, las personas con ingresos bajos (menos de 2 veces el IPREM) y profesionales a 5 años o menos de jubilarse, si tenían el coche antes del 15 de septiembre de 2025 (art. 10.1).",
+    "residentes_exentos": false,
+    "visitantes": "No hay permiso general de visita: solo se restringen los coches sin etiqueta. Se puede entrar para ir a un taller de la zona (hasta 7 días, renovables) y los coches con matrícula extranjera equivalentes pueden pedir permiso de hasta 6 meses. Desde el 15 de septiembre de 2027 la zona se amplía y desde 2030 tampoco entrará la etiqueta B.",
+    "fuente": "https://www.araba.eus/botha/Boletines/pdfni/2025/048/2025_048_01277_C.pdf",
+    "revisado": "2026-12-07"
+  },
   "Zaragoza": {
     "historicos": "Pueden entrar los vehículos clasificados como históricos por la DGT, registrándolos antes en el registro municipal de la zona. La autorización no caduca.",
     "pmr": "Pueden entrar mientras tengan la tarjeta de movilidad reducida en vigor, colocada en el parabrisas, registrando antes el vehículo.",
