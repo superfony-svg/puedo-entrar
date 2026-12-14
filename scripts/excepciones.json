@@ -46,6 +46,45 @@
     "fuente": "https://www.race.es/coche-sin-etiqueta-madrid",
     "revisado": "2026-11-24"
   },
+  "Pamplona": {
+    "historicos": "La ordenanza no los incluye entre las excepciones: si tu histórico no tiene etiqueta, pregunta antes en el 010 o en accesocascoantiguo.com.",
+    "pmr": "Pueden entrar sin etiqueta los titulares de la tarjeta de estacionamiento para personas con movilidad reducida (también para personas dependientes, hasta 2 coches).",
+    "residentes": "Pagar aquí el impuesto no da permiso. Solo entran sin etiqueta los vecinos con tarjeta de residente del Casco Antiguo (sectores 1 y 2, Paseo de Sarasate) y quienes tienen plaza de garaje o reserva dentro.",
+    "residentes_exentos": false,
+    "visitantes": "Los coches sin etiqueta solo pueden entrar si un comercio de la zona autoriza el acceso. Los accesos puntuales de 30 minutos, los clientes de hoteles sin aparcamiento y los repartos necesitan etiqueta. Además hay que cumplir las normas de acceso al Casco Antiguo.",
+    "tramite": "https://www.pamplona.es/zona-de-bajas-emisiones-de-pamplona",
+    "fuente": "https://www.pamplona.es/sites/default/files/2025-10/ordenanzareguladorazonadebajasemisionespleno.pdf",
+    "revisado": "2026-12-14"
+  },
+  "Terrassa": {
+    "historicos": "Pueden circular hasta 24 días al año (del 1 de enero al 31 de diciembre).",
+    "pmr": "Pueden pedir autorización los vehículos que llevan a personas con movilidad reducida, y también quien tiene una enfermedad o discapacidad que le impide usar el transporte público o recibe tratamientos médicos periódicos. Las autorizaciones duran un año y se renuevan.",
+    "residentes": "Pagar aquí el impuesto no da permiso. No necesitan autorización los vecinos empadronados dentro de la zona cuyo coche ya estaba censado dentro el 9 de diciembre de 2025. También hay permisos para rentas bajas (menos de 2 IPREM) y profesionales a menos de 5 años de jubilarse.",
+    "residentes_exentos": false,
+    "visitantes": "Solo se aplica los laborables de 7:00 a 20:00. Los coches sin etiqueta se multan (200 €) si entran más de 24 días al año sin autorización. Los talleres de dentro de la zona tramitan el permiso de sus clientes. Matrícula extranjera: hay que registrarse antes.",
+    "tramite": "https://www.zbe.cat",
+    "fuente": "https://www.terrassa.cat/documents/12006/84690102/FAQS+Desembre+2025/3801503a-5329-4bf4-8484-2cd80f786532",
+    "revisado": "2026-12-14"
+  },
+  "Sabadell": {
+    "historicos": "La página del Ayuntamiento no los menciona: consulta en la sede electrónica antes de entrar.",
+    "pmr": "Exentos los vehículos de personas con movilidad reducida y los que llevan a personas con una enfermedad o discapacidad que les impide usar el transporte público.",
+    "residentes": "Pagar aquí el impuesto no da permiso. Los vecinos empadronados dentro de la zona con el coche censado dentro pueden pedir una autorización temporal (se pierde si cambian de domicilio o de coche). También hay permiso para rentas bajas (menos de 2 IPREM).",
+    "residentes_exentos": false,
+    "visitantes": "Los coches sin etiqueta pueden pedir hasta 24 autorizaciones de un día al año. Solo se aplica los laborables de 7:00 a 20:00.",
+    "tramite": "https://web.sabadell.cat/exempcions-autoritzacions-i-moratories",
+    "fuente": "https://web.sabadell.cat/exempcions-autoritzacions-i-moratories",
+    "revisado": "2026-12-14"
+  },
+  "Tarragona": {
+    "historicos": "Pueden entrar inscribiéndolos antes en el registro de la ZBE (zbe@tarragona.cat, 977 053 077).",
+    "pmr": "Pueden entrar los vehículos que llevan a personas con movilidad reducida, inscribiéndolos antes en el registro de la ZBE.",
+    "residentes": "Los coches sin etiqueta de personas domiciliadas en Tarragona pueden entrar hasta el 31 de diciembre de 2027, según la modificación de la ordenanza publicada el 3 de diciembre de 2026 (antes, los de fuera de la zona solo hasta el 31/12/2026). Pueden aparcar solo en su sector.",
+    "visitantes": "Los coches sin etiqueta pueden entrar hasta 24 días al año sin inscribirse (antes eran 12). Si vas a un aparcamiento público de dentro de la zona, el permiso es automático. Solo se aplica los laborables de 7:00 a 19:00.",
+    "tramite": "https://www.tarragona.cat/zbe",
+    "fuente": "https://aplicacions.dipta.cat/bopt/web/anunci/descarrega-pdf/366975",
+    "revisado": "2026-12-14"
+  },
   "Bilbao": {
     "historicos": "Exentos los vehículos catalogados como históricos, pidiendo autorización antes del primer acceso con la resolución de catalogación.",
     "pmr": "Exentos si llevan a una persona con tarjeta de movilidad reducida, comunicando los accesos por internet con la tarjeta y la matrícula.",
